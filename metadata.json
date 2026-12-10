@@ -1,0 +1,8 @@
+{
+  "name": "Printable Christmas Gift Tags & Folded Card Maker",
+  "description": "Offline-ready 100% vector printable maker for 8-Up Christmas gift tag sheets and half-fold holiday greeting cards in US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
