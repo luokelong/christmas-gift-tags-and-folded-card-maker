@@ -528,7 +528,7 @@ export function ChristmasPrintCanvas({
           {showFreeWatermark ? (
             <text
               x={widthPt / 2}
-              y={heightPt - marginPt + 2}
+              y={heightPt - marginPt - 2}
               fill="#999999"
               fontFamily={palette.bodyFont}
               fontSize={7.8}

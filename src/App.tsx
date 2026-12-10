@@ -254,7 +254,7 @@ export default function App() {
                 type="button"
                 aria-pressed={isSelected}
                 onClick={() => updateFormField('mode', item.id)}
-                className={`min-h-[36px] px-2.5 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-slate-900 ${
+                className={`min-h-[36px] min-w-0 px-2.5 py-1.5 rounded-md text-xs font-medium whitespace-nowrap truncate transition-colors focus-visible:outline-2 focus-visible:outline-slate-900 ${
                   isSelected
                     ? 'bg-white text-slate-900 shadow-[0_1px_2px_rgba(15,23,42,0.08)]'
                     : 'text-slate-600 hover:text-slate-900'
@@ -431,7 +431,7 @@ export default function App() {
                     type="button"
                     aria-pressed={isSelected}
                     onClick={() => updateFormField('cardPageCount', opt.count)}
-                    className={`min-h-[36px] px-2.5 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-slate-900 ${
+                    className={`min-h-[36px] min-w-0 px-2 py-1.5 rounded-md text-xs font-medium whitespace-nowrap truncate transition-colors focus-visible:outline-2 focus-visible:outline-slate-900 ${
                       isSelected
                         ? 'bg-white text-slate-900 shadow-[0_1px_2px_rgba(15,23,42,0.08)]'
                         : 'text-slate-600 hover:text-slate-900'
